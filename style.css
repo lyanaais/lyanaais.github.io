@@ -166,6 +166,8 @@ em {
 .status { font-size: 0.78rem; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
 .status.live { color: #c4f5d4; border-color: rgba(74, 222, 128, 0.35); background: rgba(74, 222, 128, 0.08); }
 .link { color: var(--purple-light); font-weight: 500; margin-top: auto; display: inline-flex; gap: 6px; }
+.project-links { display: flex; gap: 22px; margin-top: auto; flex-wrap: wrap; }
+.project-links .link { margin-top: 0; }
 .card.soon { border-style: dashed; background: transparent; }
 .card.soon:hover { transform: none; box-shadow: none; border-color: var(--line); }
 

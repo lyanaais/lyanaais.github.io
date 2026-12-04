@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +8,7 @@
   <link rel="icon" href="images/avatar.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,15 +20,18 @@
     <div class="container nav-inner">
       <a href="#top" class="logo">
         <img src="images/avatar.png" alt="" class="logo-img">
-        <span>Lyan</span>
+        <span data-i18n="name">Lyan</span>
       </a>
       <nav class="links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#journey">Journey</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#journey" data-i18n="nav.journey">Journey</a>
       </nav>
-      <a href="#contact" class="btn glass small">Contact</a>
+      <div class="nav-right">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch to Arabic">ع</button>
+        <a href="#contact" class="btn glass small" data-i18n="nav.contact">Contact</a>
+      </div>
     </div>
   </header>
 
@@ -37,28 +40,25 @@
     <!-- Hero -->
     <section class="hero container">
       <div class="pill">
-        <span class="pill-tag">IS Student</span>
-        <span>King Abdulaziz University</span>
+        <span class="pill-tag" data-i18n="hero.tag">IS Student</span>
+        <span data-i18n="hero.uni">King Abdulaziz University</span>
       </div>
 
-      <h1>
-        Hi, I'm <em>Lyan</em>.<br>
-        I turn ideas into code.
-      </h1>
+      <h1 data-i18n="hero.title">Hi, I'm <em>Lyan</em>.<br>I turn ideas into code.</h1>
 
       <p class="typer" aria-live="polite">
         <span id="typed"></span><span class="caret">|</span>
       </p>
 
       <div class="actions">
-        <a href="#projects" class="btn glass">My projects <span class="arrow">→</span></a>
+        <a href="#projects" class="btn glass"><span data-i18n="hero.cta">My projects</span> <span class="arrow">→</span></a>
       </div>
     </section>
 
     <!-- Marquee -->
     <section class="marquee-wrap" aria-label="Languages and tools">
-      <p class="marquee-label">Working with</p>
-      <div class="marquee">
+      <p class="marquee-label" data-i18n="marquee">Working with</p>
+      <div class="marquee" dir="ltr">
         <div class="marquee-track">
           <span>Python</span><span>Java</span><span>C++</span><span>C#</span><span>Assembly</span>
           <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>Microsoft Office</span>
@@ -70,26 +70,19 @@
 
     <!-- About -->
     <section id="about" class="section container">
-      <p class="label">About me</p>
+      <p class="label" data-i18n="about.label">About me</p>
       <div class="about">
         <div class="about-avatar">
           <img src="images/avatar.png" alt="Pixel-art avatar of a purple hooded figure">
         </div>
         <div>
-          <h2>The <em>bridge</em> between people and code.</h2>
-          <p class="body">
-            I'm a third-year Information Systems student at King Abdulaziz University (FCIT).
-            I love solving problems, and I care just as much about explaining the solution
-            in a way anyone can understand. That's what drew me to Information Systems:
-            it puts me right between everyday people and the technology they use.
-          </p>
-          <p class="body small-note">
-            And the purple? It's the color of my college, FCIT. It just feels like me.
-          </p>
+          <h2 data-i18n="about.title">The <em>bridge</em> between people and code.</h2>
+          <p class="body" data-i18n="about.body">I'm a third-year Information Systems student at King Abdulaziz University (FCIT). I love solving problems, and I care just as much about explaining the solution in a way anyone can understand. That's what drew me to Information Systems: it puts me right between everyday people and the technology they use.</p>
+          <p class="body small-note" data-i18n="about.note">And the purple? It's the color of my college, FCIT. It just feels like me.</p>
           <div class="facts">
-            <div><span>Studying</span>Information Systems, 3rd year</div>
-            <div><span>University</span>King Abdulaziz University</div>
-            <div><span>Languages</span>Arabic · English</div>
+            <div><span data-i18n="facts.k1">Studying</span><b data-i18n="facts.v1">Information Systems, 3rd year</b></div>
+            <div><span data-i18n="facts.k2">University</span><b data-i18n="facts.v2">King Abdulaziz University</b></div>
+            <div><span data-i18n="facts.k3">Languages</span><b data-i18n="facts.v3">Arabic · English</b></div>
           </div>
         </div>
       </div>
@@ -97,105 +90,105 @@
 
     <!-- Skills -->
     <section id="skills" class="section container">
-      <p class="label">Skills</p>
-      <h2>What I <em>work</em> with.</h2>
+      <p class="label" data-i18n="skills.label">Skills</p>
+      <h2 data-i18n="skills.title">What I <em>work</em> with.</h2>
       <div class="skills">
         <article class="card">
           <div class="card-icon">{ }</div>
-          <h3>Programming</h3>
-          <p>Writing programs and solving problems in several languages.</p>
+          <h3 data-i18n="skills.c1.t">Programming</h3>
+          <p data-i18n="skills.c1.p">Writing programs and solving problems in several languages.</p>
           <ul class="tags"><li>Python</li><li>Java</li><li>C++</li><li>C#</li><li>Assembly</li></ul>
         </article>
         <article class="card">
           <div class="card-icon">&lt;/&gt;</div>
-          <h3>Web</h3>
-          <p>Building web pages that look good on any screen.</p>
+          <h3 data-i18n="skills.c2.t">Web</h3>
+          <p data-i18n="skills.c2.p">Building web pages that look good on any screen.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
         </article>
         <article class="card">
           <div class="card-icon">✦</div>
-          <h3>Strengths</h3>
-          <p>The things that help me learn fast and get work done.</p>
-          <ul class="tags"><li>Problem solving</li><li>Self-learning</li><li>Microsoft Office</li></ul>
+          <h3 data-i18n="skills.c3.t">Strengths</h3>
+          <p data-i18n="skills.c3.p">The things that help me learn fast and get work done.</p>
+          <ul class="tags"><li data-i18n="skills.c3.a">Problem solving</li><li data-i18n="skills.c3.b">Self-learning</li><li>Microsoft Office</li></ul>
         </article>
       </div>
     </section>
 
     <!-- Projects -->
     <section id="projects" class="section container">
-      <p class="label">Projects</p>
-      <h2>Things I've <em>built</em>.</h2>
+      <p class="label" data-i18n="projects.label">Projects</p>
+      <h2 data-i18n="projects.title">Things I've <em>built</em>.</h2>
       <div class="projects">
         <article class="card project">
           <div class="project-top">
             <span class="num">01</span>
-            <span class="status live">Live</span>
+            <span class="status live" data-i18n="projects.live">Live</span>
           </div>
-          <h3>Personal Portfolio</h3>
-          <p>This website. Built from scratch with HTML, CSS and JavaScript, with an animated network background drawn on a canvas.</p>
+          <h3 data-i18n="projects.p1.t">Personal Portfolio</h3>
+          <p data-i18n="projects.p1.p">This website. Built from scratch with HTML, CSS and JavaScript, with an animated network background drawn on a canvas.</p>
           <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-          <a href="https://github.com/lyanaais/lyanaais.github.io" target="_blank" rel="noopener" class="link">View code <span class="arrow">→</span></a>
+          <a href="https://github.com/lyanaais/lyanaais.github.io" target="_blank" rel="noopener" class="link"><span data-i18n="projects.code">View code</span> <span class="arrow">→</span></a>
         </article>
         <article class="card project soon">
           <div class="project-top">
             <span class="num">02</span>
-            <span class="status">Soon</span>
+            <span class="status" data-i18n="projects.soon">Soon</span>
           </div>
-          <h3>More on the way</h3>
-          <p>I'm adding my course projects and side projects here as I finish them.</p>
+          <h3 data-i18n="projects.p2.t">More on the way</h3>
+          <p data-i18n="projects.p2.p">I'm adding my course projects and side projects here as I finish them.</p>
         </article>
       </div>
     </section>
 
     <!-- Journey -->
     <section id="journey" class="section container">
-      <p class="label">Journey</p>
-      <h2>How I got <em>here</em>.</h2>
+      <p class="label" data-i18n="journey.label">Journey</p>
+      <h2 data-i18n="journey.title">How I got <em>here</em>.</h2>
       <ol class="timeline">
         <li>
           <span class="dot"></span>
-          <span class="when">Childhood</span>
-          <h3>My first website</h3>
-          <p>I was always curious about computers and what's behind a website, so I tried building one myself. That's where it started.</p>
+          <span class="when" data-i18n="j1.w">Childhood</span>
+          <h3 data-i18n="j1.t">My first website</h3>
+          <p data-i18n="j1.p">I was always curious about computers and what's behind a website, so I tried building one myself. That's where it started.</p>
         </li>
         <li>
           <span class="dot"></span>
           <span class="when">2023</span>
-          <h3>Started Information Systems</h3>
-          <p>Joined the Faculty of Computing and Information Technology (FCIT) at King Abdulaziz University.</p>
+          <h3 data-i18n="j2.t">Started Information Systems</h3>
+          <p data-i18n="j2.p">Joined the Faculty of Computing and Information Technology (FCIT) at King Abdulaziz University.</p>
         </li>
         <li>
           <span class="dot"></span>
-          <span class="when">University</span>
-          <h3>Programming finally clicked</h3>
-          <p>Studying Java is when I felt I truly understood programming. I've since written code in Python, C++, C# and Assembly too.</p>
+          <span class="when" data-i18n="j3.w">University</span>
+          <h3 data-i18n="j3.t">Programming finally clicked</h3>
+          <p data-i18n="j3.p">Studying Java is when I felt I truly understood programming. I've since written code in Python, C++, C# and Assembly too.</p>
         </li>
         <li>
           <span class="dot"></span>
-          <span class="when">Outside class</span>
-          <h3>Learning beyond the classroom</h3>
-          <p>Most of my growth happens outside lectures. I keep myself busy with:</p>
+          <span class="when" data-i18n="j4.w">Outside class</span>
+          <h3 data-i18n="j4.t">Learning beyond the classroom</h3>
+          <p data-i18n="j4.p">Most of my growth happens outside lectures. I keep myself busy with:</p>
           <div class="extras">
-            <div><strong>Building websites</strong>Turning ideas into real pages on my own.</div>
-            <div><strong>Problem solving</strong>Practicing challenges to sharpen how I think.</div>
-            <div><strong>Workshops &amp; courses</strong>Picking up new skills and earning certificates.</div>
-            <div><strong>Student clubs</strong>Learning with others and taking part in activities.</div>
+            <div><strong data-i18n="x1.t">Building websites</strong><span data-i18n="x1.p">Turning ideas into real pages on my own.</span></div>
+            <div><strong data-i18n="x2.t">Problem solving</strong><span data-i18n="x2.p">Practicing challenges to sharpen how I think.</span></div>
+            <div><strong data-i18n="x3.t">Workshops &amp; courses</strong><span data-i18n="x3.p">Picking up new skills and earning certificates.</span></div>
+            <div><strong data-i18n="x4.t">Student clubs</strong><span data-i18n="x4.p">Learning with others and taking part in activities.</span></div>
           </div>
         </li>
         <li class="now">
           <span class="dot"></span>
-          <span class="when">Now · 3rd year</span>
-          <h3>Exploring networks &amp; cybersecurity</h3>
-          <p>Learning how the internet works under the hood, and how to keep it secure.</p>
+          <span class="when" data-i18n="j5.w">Now · 3rd year</span>
+          <h3 data-i18n="j5.t">Exploring networks &amp; cybersecurity</h3>
+          <p data-i18n="j5.p">Learning how the internet works under the hood, and how to keep it secure.</p>
         </li>
       </ol>
     </section>
 
     <!-- Contact -->
     <section id="contact" class="section container contact">
-      <p class="label">Contact</p>
-      <h2>Let's <em>talk</em>.</h2>
-      <p class="body">Have a project, an idea, or an opportunity? You can find me here.</p>
+      <p class="label" data-i18n="contact.label">Contact</p>
+      <h2 data-i18n="contact.title">Let's <em>talk</em>.</h2>
+      <p class="body" data-i18n="contact.body">Have a project, an idea, or an opportunity? You can find me here.</p>
       <div class="actions center">
         <a href="https://github.com/lyanaais" class="btn solid" target="_blank" rel="noopener">GitHub <span class="arrow">→</span></a>
         <a href="https://www.linkedin.com/in/layan-algarni-747a46325" class="btn glass" target="_blank" rel="noopener" id="linkedin">LinkedIn <span class="arrow">→</span></a>
@@ -205,8 +198,8 @@
   </main>
 
   <footer class="container footer">
-    <p>© <span id="year"></span> Lyan Algarni</p>
-    <p>Built with HTML, CSS &amp; JavaScript</p>
+    <p>© <span id="year"></span> <span data-i18n="fullname">Lyan Algarni</span></p>
+    <p data-i18n="footer.built">Built with HTML, CSS &amp; JavaScript</p>
   </footer>
 
   <a href="#top" class="to-top" aria-label="Back to top">↑</a>
